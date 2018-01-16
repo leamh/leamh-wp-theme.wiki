@@ -31,3 +31,7 @@ E.g. `__Italic Text Here__`
 
 To make a passage Underlined, wrap it in double tildes.
 E.g. `~~Underlined Text Here~~`
+
+# Empty Entries
+
+In the case of a word that has an array for one of the attributes (notes, e.g.), but one instance of the word does not have a note, place a set of quotes with nothing in them ( `""` ) to indicate that notes should not be displayed for that instance. 
